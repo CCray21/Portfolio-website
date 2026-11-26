@@ -3,7 +3,7 @@ import styles from './ProjectCard.module.css';
 
 function ProjectCard({ title, img, description, color, link, index }) {
   const ref = useRef();
-  const [isVisible, setIsVisible] = useState(false);
+  const [isVisible , setIsVisible] = useState(false);
   // delay handled via CSS var
 
 
