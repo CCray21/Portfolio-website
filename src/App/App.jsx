@@ -1,6 +1,6 @@
 import {useEffect} from 'react';
 import Header from '../Header/Header.jsx'
-import Card from '../Profile card/Card.jsx';
+import ProfileCard from '../Profile card/Card.jsx';
 import styles from './App.module.css';
 import ProjectsSection from '../ProjectsSection/ProjectsSection.jsx';
 import ContactSection from '../ContactSection/ContactSection.jsx';
@@ -20,7 +20,7 @@ function App() {
       <Header activeSection={activeSection} />
       <section className={styles.aboutMe} id="aboutMe">
         <div className="container">
-          <Card/>
+          <ProfileCard/>
         </div>
       </section>
       <section className={styles.projects} id="projects">
